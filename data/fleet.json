@@ -1,0 +1,8 @@
+[
+ {"type":"Airbus A350","category":"Widebody","status":"Planned"},
+ {"type":"Airbus A330","category":"Widebody","status":"Planned"},
+ {"type":"Airbus A320","category":"Narrowbody","status":"To confirm"},
+ {"type":"Boeing 737","category":"Narrowbody","status":"Planned"},
+ {"type":"Boeing 777","category":"Widebody","status":"Planned"},
+ {"type":"Boeing 787","category":"Widebody","status":"Planned"}
+]
