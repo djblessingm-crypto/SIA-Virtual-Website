@@ -1,2 +1,41 @@
-# SIA-Virtual-Website
-Official website for Singapore Airlines Virtual — a Roblox aviation community
+# Singapore Airlines Virtual Website
+
+Premium responsive website foundation for a Roblox PTFS virtual airline community.
+
+**Slogan:** Fly Better. Fly Together.
+
+## Pages
+- `index.html` — Homepage
+- `flights.html` — Flight programme
+- `destinations.html` — Network
+- `fleet.html` — Aircraft reference
+- `experience.html` — Community experience
+- `careers.html` — Pilot, cabin crew and department pathways
+- `booking.html` — Virtual booking request prototype
+- `reviews.html` — Feedback prototype
+- `admin/index.html` — Local staff dashboard prototype
+
+## Structure
+- `assets/css/style.css` — Shared responsive navy and gold design system
+- `assets/js/app.js` — Shared navigation, page content and prototype forms
+- `assets/js/admin.js` — Local dashboard preview
+- `data/` — Initial fleet, destination and flight data
+
+## Run locally
+Open `index.html` in a modern browser. No build step is required.
+
+## Current limitations
+Booking and feedback forms use browser `localStorage` only. Data remains in that browser and is not sent to staff or a server. The staff dashboard has no authentication or server-side permissions and is only a visual prototype. Do not use it for real passenger data. Discord OAuth, live flight schedules, server database, production booking workflow and staff role permissions are not connected yet.
+
+## Next stages
+1. Confirm brand assets, image library and official Discord invite.
+2. Complete public-page design and responsive testing.
+3. Build secure backend, database, staff authentication and role-based permissions.
+4. Connect booking approvals, flight operations and Discord notifications.
+5. Add audit logs, privacy controls, validation and production deployment.
+
+## Independence notice
+Singapore Airlines Virtual is an independent Roblox PTFS virtual airline/community project. It is not affiliated with, endorsed by, or operated by Singapore Airlines Limited or Roblox Corporation. All trademarks remain the property of their respective owners.
+
+## Credits
+Website foundation created for the Singapore Airlines Virtual website project.
