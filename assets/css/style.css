@@ -106,3 +106,37 @@ body{background:radial-gradient(ellipse at 12% 0%,rgba(199,232,250,.34),transpar
 @media(max-width:960px){.hero .container{display:block}.hero-glass-card{display:none}.editorial-grid,.editorial-grid.reverse{grid-template-columns:1fr;gap:26px}.editorial-grid.reverse .editorial-copy,.editorial-grid.reverse .editorial-image{order:initial}.glass-feature-row{grid-template-columns:1fr 1fr}.hero{min-height:620px!important}}
 @media(max-width:620px){.hero{min-height:600px!important}.hero:before{inset:10px;border-radius:24px}.hero h1{font-size:clamp(47px,13vw,68px)!important}.section{padding:65px 0}.editorial-image,.editorial-image img{min-height:270px;height:270px}.glass-feature-row{grid-template-columns:1fr}.cta-glass{padding:42px 22px}.card{padding:24px!important}}
 @media(prefers-reduced-motion:reduce){.card,.editorial-image img{transition:none!important}}
+
+
+/* IMAGE-LED LUXURY GLASS LAYOUTS */
+.hero-glass-card{position:relative;isolation:isolate;overflow:hidden;min-height:430px!important;border-radius:38px!important;background:linear-gradient(155deg,rgba(255,255,255,.72),rgba(210,238,253,.56))!important}
+.hero-card-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.32;filter:saturate(.82)}
+.hero-glass-card:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(255,255,255,.22),rgba(230,246,255,.88))}
+.image-story-grid{display:grid;grid-template-columns:1fr 1.08fr;align-items:center;gap:clamp(28px,5vw,70px)}
+.image-story-grid.reverse .image-story-copy{order:2}
+.image-story-grid.reverse .section-photo{order:1}
+.image-story-copy h2,.image-feature-heading h2,.glass-story-heading h2{font-family:Georgia,'Times New Roman',serif;font-weight:500;font-size:clamp(35px,4.6vw,58px);line-height:1.08;letter-spacing:-.04em;color:#16466b;margin:12px 0 18px}
+.image-story-copy p,.glass-story-heading p,.image-feature-heading p{color:#627f93;max-width:590px}
+.image-story-copy .story-lead{font-size:18px;color:#315f7c}
+.section-photo{position:relative;margin:0;min-height:330px;overflow:hidden;border-radius:34px;border:1px solid rgba(255,255,255,.96);background:#eaf7ff;box-shadow:0 30px 75px rgba(38,111,151,.17),inset 0 1px 0 #fff}
+.section-photo img{display:block;width:100%;height:370px;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.section-photo:hover img{transform:scale(1.045)}
+.section-photo:after{content:"";position:absolute;inset:45% 0 0;background:linear-gradient(transparent,rgba(9,43,65,.48));pointer-events:none}
+.section-photo figcaption{position:absolute;bottom:20px;left:23px;z-index:1;color:white;font-size:10px;letter-spacing:.16em;text-transform:uppercase}
+.glass-story-section{background:linear-gradient(180deg,rgba(230,245,255,.45),rgba(255,255,255,.2));border-top:1px solid rgba(255,255,255,.8);border-bottom:1px solid rgba(255,255,255,.8)}
+.glass-story-heading{max-width:760px;margin:0 auto 34px;text-align:center}
+.glass-story-heading p{margin:0 auto}
+.glass-story-layout{display:grid;grid-template-columns:1.1fr .9fr;align-items:stretch;gap:20px}
+.glass-story-layout .section-photo,.image-feature-grid .section-photo{height:100%;min-height:340px}
+.glass-story-layout .section-photo img,.image-feature-grid .section-photo img{height:100%;min-height:340px}
+.glass-story-panels{display:grid;gap:18px}
+.glass-story-panels .glass-panel{min-height:0}
+.image-feature-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:30px}
+.image-feature-heading h2{margin-bottom:0}
+.image-feature-heading>p{max-width:430px}
+.image-feature-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:stretch}
+.image-feature-panel{display:flex;flex-direction:column;justify-content:center;padding:clamp(26px,4vw,48px)!important}
+.image-feature-panel h3{font-size:clamp(27px,3vw,38px)!important}
+.image-feature-panel p{color:#668398}
+@media(max-width:850px){.image-story-grid,.glass-story-layout,.image-feature-grid{grid-template-columns:1fr}.image-story-grid.reverse .image-story-copy,.image-story-grid.reverse .section-photo{order:initial}.image-feature-heading{display:block}.image-feature-heading>p{margin-top:16px}.section-photo,.section-photo img{min-height:280px;height:300px}.hero-glass-card{display:none!important}}
+@media(max-width:620px){.image-story-copy h2,.image-feature-heading h2,.glass-story-heading h2{font-size:36px}.image-story-grid{gap:22px}.section-photo,.section-photo img{height:255px;min-height:255px;border-radius:25px}.glass-story-layout{gap:14px}}
