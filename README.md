@@ -15,6 +15,11 @@ Premium responsive website foundation for a Roblox PTFS virtual airline communit
 - `reviews.html` — Feedback prototype
 - `admin/index.html` — Local staff dashboard prototype
 
+## Visual experience
+- Fifteen editorial content sections on each main public page (home, flights, destinations, fleet, experience and careers).
+- Premium white and light-blue liquid-glass styling with translucent surfaces, soft depth, rounded cards and responsive layouts.
+- Destination photography is referenced from the separate `djblessingm-crypto/SOUT-IMAGE` repository. Aircraft photos showing another airline's livery are intentionally not used as Singapore Airlines Virtual fleet imagery.
+
 ## Structure
 - `assets/css/style.css` — Shared responsive navy and gold design system
 - `assets/js/app.js` — Shared navigation, page content and prototype forms
