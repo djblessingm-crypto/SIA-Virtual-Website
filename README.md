@@ -29,7 +29,7 @@ Booking and feedback forms use browser `localStorage` only. Data remains in that
 
 ## Next stages
 1. Confirm brand assets, image library and official Discord invite.
-2. Complete public-page design and responsive testing.
+2. Complete image-led public-page design and test every page on desktop and mobile.
 3. Build secure backend, database, staff authentication and role-based permissions.
 4. Connect booking approvals, flight operations and Discord notifications.
 5. Add audit logs, privacy controls, validation and production deployment.
